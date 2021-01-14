@@ -1,6 +1,5 @@
 # IDE files
 .DS_Store
-.vscode
 .idea
 .iml
 .history
@@ -29,3 +28,4 @@ target
 out
 out
 gen
+config.bat
